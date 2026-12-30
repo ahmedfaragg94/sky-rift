@@ -1,0 +1,19 @@
+=== ARABIC ===
+الاسم: سكاي ريفت
+وصف قصير (80 حرف): سباق مركبات طايرة بين جزر عائمة وبوابات نارية.
+
+الوصف الكامل:
+سباق مركبات طايرة بسرعة خيالية فوق بحر من السحاب. اعبر البوابات النارية عشان تشحن النيترو، وتجنب الكريستالات، واجمع الجواهر، وسابق 7 منافسين. اتحكم بالإمالة أو باللمس، وافتح مركبات وعوالم جديدة.
+
+=== ENGLISH ===
+Title: Sky Rift
+Short description (80 chars): Fly through fiery gates between floating islands.
+
+Full description:
+Race hover ships at crazy speed above a sea of clouds. Fly through fiery gates to charge your boost, dodge crystals, collect gems and beat 7 rivals. Steer by tilting or touch, and unlock new ships and worlds.
+
+Category: Games
+Content rating: fill the questionnaire honestly (no violence/gambling unless the game has them)
+Contains ads: NO
+In-app purchases: NO (until billing is wired)
+Privacy policy URL: host privacy.html next to the game, e.g. https://USER.github.io/sky-rift/privacy.html
